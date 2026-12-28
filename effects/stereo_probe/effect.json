@@ -1,0 +1,12 @@
+{
+  "name": "Stereo Probe",
+  "type_name": "Reverb",
+  "group": 8,
+  "public_id": "0x0c000042",
+  "source": "stereo_probe.c",
+  "init": "stereo_probe_init",
+  "process": "stereo_probe_process",
+  "parameters": [
+    {"name": "Step", "storage_index": 0, "min": 0.5, "max": 3.0, "step": 0.5, "default": 1.0, "knob": 255, "flags": 0, "display_code": 21}
+  ]
+}
